@@ -1,0 +1,432 @@
+{
+"version": 1,
+"textures": {
+"paintedSteelRoughness()": {
+"single": true,
+"parts": {
+"tex": {
+"file": "t1d073bae.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 2,
+"ry": 2,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"crateWood()": {
+"single": true,
+"parts": {
+"tex": {
+"file": "t2ef0e06a.webp",
+"cs": "srgb",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"corrugated(8e4d7c0f)": {
+"single": false,
+"parts": {
+"map": {
+"file": "t494cf059_map.webp",
+"cs": "srgb",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "t494cf059_normalMap.webp",
+"cs": "",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"corrugated(c507ce99)": {
+"single": false,
+"parts": {
+"map": {
+"file": "tbc302769_map.webp",
+"cs": "srgb",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "tbc302769_normalMap.webp",
+"cs": "",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"corrugated(a41b2251)": {
+"single": false,
+"parts": {
+"map": {
+"file": "t1ca06000_map.webp",
+"cs": "srgb",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "t1ca06000_normalMap.webp",
+"cs": "",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"floorTexture(0d1636a2,haute)": {
+"single": true,
+"parts": {
+"tex": {
+"file": "t71328717.webp",
+"cs": "srgb",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 16,
+"w": 4000,
+"h": 2400
+}
+},
+"q": "haute"
+},
+"concreteRoughness()": {
+"single": true,
+"parts": {
+"tex": {
+"file": "tcbc4ea9f.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 25,
+"ry": 15,
+"an": 8,
+"w": 512,
+"h": 512
+}
+}
+},
+"concreteNormal()": {
+"single": true,
+"parts": {
+"tex": {
+"file": "t46167b42.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 25,
+"ry": 15,
+"an": 8,
+"w": 512,
+"h": 512
+}
+}
+},
+"groundTexture()": {
+"single": true,
+"parts": {
+"tex": {
+"file": "t5dd0f8a6.webp",
+"cs": "srgb",
+"ws": 1000,
+"wt": 1000,
+"rx": 40,
+"ry": 40,
+"an": 8,
+"w": 512,
+"h": 512
+}
+}
+},
+"asphaltTexture()": {
+"single": true,
+"parts": {
+"tex": {
+"file": "t5efab564.webp",
+"cs": "srgb",
+"ws": 1000,
+"wt": 1000,
+"rx": 10,
+"ry": 10,
+"an": 8,
+"w": 512,
+"h": 512
+}
+}
+},
+"corrugated(f8acd5d2)": {
+"single": false,
+"parts": {
+"map": {
+"file": "t70ec302d_map.webp",
+"cs": "srgb",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "t70ec302d_normalMap.webp",
+"cs": "",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"fabricTextures(#26508a,suit)": {
+"single": false,
+"parts": {
+"map": {
+"file": "t626229f7_map.webp",
+"cs": "srgb",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "t626229f7_normalMap.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"fabricTextures(#6f767d,suit)": {
+"single": false,
+"parts": {
+"map": {
+"file": "tb87967a3_map.webp",
+"cs": "srgb",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "tb87967a3_normalMap.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"fabricTextures(#e6e6e1,suit)": {
+"single": false,
+"parts": {
+"map": {
+"file": "td34fd86f_map.webp",
+"cs": "srgb",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "td34fd86f_normalMap.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"fabricTextures(#232f3d,suit)": {
+"single": false,
+"parts": {
+"map": {
+"file": "t04465781_map.webp",
+"cs": "srgb",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "t04465781_normalMap.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"fabricTextures(#cde23a,vest)": {
+"single": false,
+"parts": {
+"map": {
+"file": "t8b5e44d4_map.webp",
+"cs": "srgb",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "t8b5e44d4_normalMap.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"fabricTextures(#ee781e,vest)": {
+"single": false,
+"parts": {
+"map": {
+"file": "t750de997_map.webp",
+"cs": "srgb",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "t750de997_normalMap.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"fabricTextures(#1b2838,plain)": {
+"single": false,
+"parts": {
+"map": {
+"file": "t1835093a_map.webp",
+"cs": "srgb",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+},
+"normalMap": {
+"file": "t1835093a_normalMap.webp",
+"cs": "",
+"ws": 1000,
+"wt": 1000,
+"rx": 1,
+"ry": 1,
+"an": 8,
+"w": 256,
+"h": 256
+}
+}
+},
+"floorTexture(0d1636a2,basse)": {
+"single": true,
+"parts": {
+"tex": {
+"file": "t05ca2a06.webp",
+"cs": "srgb",
+"ws": 1001,
+"wt": 1001,
+"rx": 1,
+"ry": 1,
+"an": 16,
+"w": 2200,
+"h": 1320
+}
+},
+"q": "basse"
+}
+}
+}

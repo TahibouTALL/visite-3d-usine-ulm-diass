@@ -1,0 +1,476 @@
+{
+ "hall": {
+  "L": 50.0,
+  "l": 30.0,
+  "h": 8.0,
+  "surface": 1500.0
+ },
+ "degagement": {
+  "nom": "Dégagement",
+  "x": 28,
+  "y": 8,
+  "L": 6,
+  "l": 2,
+  "surface": 12
+ },
+ "zones": [
+  {
+   "code": "Z1a",
+   "zone": "Réception / déballage QC1 – contrôle d'entrée",
+   "x": 0,
+   "y": 9,
+   "L": 8,
+   "l": 12,
+   "surface": 96,
+   "famille": "logistique"
+  },
+  {
+   "code": "Z1b",
+   "zone": "Magasin kits : 2 racks × 3 niveaux = 12 caisses 4,3 m (7 kits + moteurs)",
+   "x": 0,
+   "y": 21,
+   "L": 8,
+   "l": 9,
+   "surface": 72,
+   "famille": "logistique"
+  },
+  {
+   "code": "Z1c",
+   "zone": "Kitting & consommables (rivets, visserie) + quarantaine",
+   "x": 0,
+   "y": 0,
+   "L": 8,
+   "l": 9,
+   "surface": 72,
+   "famille": "logistique"
+  },
+  {
+   "code": "Z2",
+   "zone": "P2 – Empennage & petits sous-ensembles",
+   "x": 8,
+   "y": 0,
+   "L": 8,
+   "l": 10,
+   "surface": 80,
+   "famille": "assemblage"
+  },
+  {
+   "code": "Z4",
+   "zone": "P4 – Fuselage & systèmes (bâti fuselage, train, câblage)",
+   "x": 16,
+   "y": 0,
+   "L": 12,
+   "l": 10,
+   "surface": 120,
+   "famille": "assemblage"
+  },
+  {
+   "code": "Z3",
+   "zone": "P3 – Ailes : 2 bâtis rotatifs (aile G + aile D)",
+   "x": 8,
+   "y": 20,
+   "L": 14,
+   "l": 10,
+   "surface": 140,
+   "famille": "assemblage"
+  },
+  {
+   "code": "Z3b",
+   "zone": "QC2 – inspection structure (ailes et fuselage) avant peinture",
+   "x": 22,
+   "y": 20,
+   "L": 7,
+   "l": 10,
+   "surface": 70,
+   "famille": "qualite"
+  },
+  {
+   "code": "Z5a",
+   "zone": "P5 – Préparation / masquage (entrée par porte EI 60 de 8 m)",
+   "x": 29,
+   "y": 20,
+   "L": 8,
+   "l": 4.5,
+   "surface": 36.0,
+   "famille": "peinture"
+  },
+  {
+   "code": "Z5b",
+   "zone": "CABINE 8×5 m (ATEX zone 1, 85 kW) porte pliante pleine largeur au sud",
+   "x": 29,
+   "y": 24.5,
+   "L": 8,
+   "l": 5.5,
+   "surface": 44.0,
+   "famille": "peinture"
+  },
+  {
+   "code": "Z5c",
+   "zone": "Mélange + 2 armoires EN 14470-1 (stock jour)",
+   "x": 37,
+   "y": 20,
+   "L": 4,
+   "l": 5,
+   "surface": 20,
+   "famille": "peinture"
+  },
+  {
+   "code": "Z5e",
+   "zone": "Sas peintres EPI, douche",
+   "x": 41,
+   "y": 20,
+   "L": 3,
+   "l": 5,
+   "surface": 15,
+   "famille": "peinture"
+  },
+  {
+   "code": "Z5t",
+   "zone": "Local technique cabine (ventilation 2 × 11 kW, batterie 60 kW) – issue nord",
+   "x": 37,
+   "y": 25,
+   "L": 7,
+   "l": 5,
+   "surface": 35,
+   "famille": "technique"
+  },
+  {
+   "code": "Z6",
+   "zone": "P6 – Jonction finale + GMP QC3 / pesée-centrage (baie 12×12)",
+   "x": 34,
+   "y": 8,
+   "L": 12,
+   "l": 12,
+   "surface": 144,
+   "famille": "assemblage"
+  },
+  {
+   "code": "Z7",
+   "zone": "Sortie avion (corridor 12 m)",
+   "x": 46,
+   "y": 8,
+   "L": 4,
+   "l": 12,
+   "surface": 48,
+   "famille": "logistique"
+  },
+  {
+   "code": "Z6b",
+   "zone": "Prépa. moteur GMP & magasin outillage",
+   "x": 38,
+   "y": 0,
+   "L": 6,
+   "l": 8,
+   "surface": 48,
+   "famille": "assemblage"
+  },
+  {
+   "code": "D",
+   "zone": "Parc chariots / dollies (ailes, fuselage)",
+   "x": 28,
+   "y": 4,
+   "L": 10,
+   "l": 4,
+   "surface": 40,
+   "famille": "logistique"
+  },
+  {
+   "code": "T1",
+   "zone": "Compresseur",
+   "x": 28,
+   "y": 0,
+   "L": 4,
+   "l": 4,
+   "surface": 16,
+   "famille": "technique"
+  },
+  {
+   "code": "T2",
+   "zone": "TGBT 150 kVA",
+   "x": 32,
+   "y": 0,
+   "L": 3,
+   "l": 4,
+   "surface": 12,
+   "famille": "technique"
+  },
+  {
+   "code": "T3",
+   "zone": "Déchets chimiques",
+   "x": 35,
+   "y": 0,
+   "L": 3,
+   "l": 4,
+   "surface": 12,
+   "famille": "technique"
+  },
+  {
+   "code": "B1",
+   "zone": "Vestiaires / sanitaires / infirmerie",
+   "x": 44,
+   "y": 0,
+   "L": 6,
+   "l": 8,
+   "surface": 48,
+   "famille": "social"
+  },
+  {
+   "code": "B2",
+   "zone": "Bureaux : direction, production, qualité/ANACIM, réunion",
+   "x": 44,
+   "y": 20,
+   "L": 6,
+   "l": 10,
+   "surface": 60,
+   "famille": "social"
+  },
+  {
+   "code": "A",
+   "zone": "ALLÉE PRINCIPALE 10 m – flux chariots & chariot élévateur – tampon WIP (ligne pulsée)",
+   "x": 8,
+   "y": 10,
+   "L": 26,
+   "l": 10,
+   "surface": 260,
+   "famille": "circulation"
+  }
+ ],
+ "total_zones": 1488.0,
+ "exterieur": [
+  {
+   "code": "S",
+   "zone": "Local solvants extérieur (REI 120)",
+   "surface": 12
+  }
+ ],
+ "secours": {
+  "extincteurs": [
+   [
+    0.7,
+    3.0
+   ],
+   [
+    4,
+    29.4
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    12,
+    29
+   ],
+   [
+    24,
+    1
+   ],
+   [
+    24,
+    29
+   ],
+   [
+    28.4,
+    19.5
+   ],
+   [
+    38,
+    19.5
+   ],
+   [
+    43.2,
+    29.2
+   ],
+   [
+    44.5,
+    1
+   ],
+   [
+    49,
+    29
+   ],
+   [
+    39.9,
+    24.5
+   ],
+   [
+    46,
+    7
+   ],
+   [
+    33.5,
+    4.5
+   ]
+  ],
+  "ria": [
+   [
+    8.2,
+    0.6
+   ],
+   [
+    27,
+    29.4
+   ],
+   [
+    45.5,
+    21.0
+   ],
+   [
+    19.5,
+    29.4
+   ]
+  ],
+  "issues": [
+   [
+    12,
+    0
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    16,
+    30
+   ],
+   [
+    40.5,
+    30
+   ],
+   [
+    47,
+    30
+   ]
+  ],
+  "pr": [
+   [
+    54.0,
+    3.0
+   ],
+   [
+    44.0,
+    32.5
+   ]
+  ]
+ },
+ "equipements": [
+  {
+   "nom": "Bâti aile G",
+   "x": 9.5,
+   "y": 27.0,
+   "L": 4.8,
+   "l": 0.9
+  },
+  {
+   "nom": "Bâti aile D",
+   "x": 9.5,
+   "y": 22.0,
+   "L": 4.8,
+   "l": 0.9
+  },
+  {
+   "nom": "Table empennage",
+   "x": 9,
+   "y": 2,
+   "L": 3,
+   "l": 1.2
+  },
+  {
+   "nom": "Table empennage",
+   "x": 9,
+   "y": 6,
+   "L": 3,
+   "l": 1.2
+  },
+  {
+   "nom": "Bâti fuselage",
+   "x": 18,
+   "y": 4,
+   "L": 6.5,
+   "l": 1.4
+  },
+  {
+   "nom": "Établi",
+   "x": 16.5,
+   "y": 8.5,
+   "L": 4,
+   "l": 0.8
+  },
+  {
+   "nom": "Racks kits",
+   "x": 0.3,
+   "y": 21.15,
+   "L": 1.4,
+   "l": 8.7
+  },
+  {
+   "nom": "Racks kits",
+   "x": 6.3,
+   "y": 21.15,
+   "L": 1.4,
+   "l": 8.7
+  },
+  {
+   "nom": "Racks bacs",
+   "x": 0.5,
+   "y": 0.5,
+   "L": 7,
+   "l": 1.0
+  },
+  {
+   "nom": "Racks bacs",
+   "x": 0.5,
+   "y": 7.5,
+   "L": 7,
+   "l": 1.0
+  },
+  {
+   "nom": "Cabine",
+   "x": 29,
+   "y": 24.5,
+   "L": 8,
+   "l": 5
+  },
+  {
+   "nom": "Compresseur",
+   "x": 28.5,
+   "y": 0.5,
+   "L": 2,
+   "l": 1.2
+  },
+  {
+   "nom": "Balances (3)",
+   "x": 34.45,
+   "y": 9,
+   "L": 3.7,
+   "l": 0.7
+  },
+  {
+   "nom": "Banc moteur",
+   "x": 40.5,
+   "y": 5.0,
+   "L": 3,
+   "l": 1.2
+  }
+ ],
+ "qc": [
+  {
+   "code": "QC1",
+   "x": 4,
+   "y": 15,
+   "role": "Contrôle d'entrée kit (inventaire, dimensionnel, certificats matière)"
+  },
+  {
+   "code": "QC2",
+   "x": 25.5,
+   "y": 25,
+   "role": "Inspection structure avant peinture (+ autocontrôles de fermeture en P3/P4)"
+  },
+  {
+   "code": "QC3",
+   "x": 40,
+   "y": 14,
+   "role": "Inspection finale, pesée, conformité avant vol"
+  }
+ ]
+}

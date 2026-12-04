@@ -1,0 +1,190 @@
+{
+ "hours_year": 1920,
+ "target": 40,
+ "avail": 0.9,
+ "takt_th": 48.0,
+ "takt_eff": 43.2,
+ "cycle": 40.0,
+ "prod_h_per_op": 36.0,
+ "total_hh": 480,
+ "critical_path_h": 300,
+ "n_min_ops": 14,
+ "n_min_stations_mono": 12,
+ "capacity_avions": 43.2,
+ "margin_vs_takt_eff": 0.07407407407407414,
+ "n_ops": 15,
+ "efficiency": 0.8888888888888888,
+ "smoothness": 13.569819453478368,
+ "pw": {
+  "T1": 480,
+  "T2": 186,
+  "T3": 216,
+  "T4": 216,
+  "T5": 276,
+  "T6": 196,
+  "T7": 98,
+  "T8": 146,
+  "T9": 58,
+  "T10": 18
+ },
+ "stations": [
+  {
+   "poste": "P1+P2",
+   "nom": "Cellule kitting (P1) + empennage (P2) – 2 opérateurs polyvalents",
+   "taches": [
+    "T1",
+    "T2"
+   ],
+   "hh": 64,
+   "ops": 2,
+   "h_par_op": 32.0,
+   "charge_pct": 88.9,
+   "ok": true
+  },
+  {
+   "poste": "P3",
+   "nom": "Ailes (2 bâtis rotatifs G + D)",
+   "taches": [
+    "T3",
+    "T4"
+   ],
+   "hh": 140,
+   "ops": 4,
+   "h_par_op": 35.0,
+   "charge_pct": 97.2,
+   "ok": true
+  },
+  {
+   "poste": "P4",
+   "nom": "Fuselage & systèmes",
+   "taches": [
+    "T5",
+    "T6"
+   ],
+   "hh": 130,
+   "ops": 4,
+   "h_par_op": 32.5,
+   "charge_pct": 90.3,
+   "ok": true
+  },
+  {
+   "poste": "P5",
+   "nom": "Peinture (cabine + préparation)",
+   "taches": [
+    "T8"
+   ],
+   "hh": 48,
+   "ops": 2,
+   "h_par_op": 24.0,
+   "charge_pct": 66.7,
+   "ok": true
+  },
+  {
+   "poste": "P6",
+   "nom": "GMP, jonction finale & inspection / livraison",
+   "taches": [
+    "T7",
+    "T9",
+    "T10"
+   ],
+   "hh": 98,
+   "ops": 3,
+   "h_par_op": 32.7,
+   "charge_pct": 90.7,
+   "ok": true
+  }
+ ],
+ "tasks": [
+  {
+   "id": "T1",
+   "nom": "Réception kit, contrôle d'entrée (QC1) & kitting",
+   "hh": 24,
+   "pred": [],
+   "zone": "Magasin / kitting"
+  },
+  {
+   "id": "T2",
+   "nom": "Assemblage empennage (stab, dérive, gouvernes)",
+   "hh": 40,
+   "pred": [
+    "T1"
+   ],
+   "zone": "Sous-ensembles"
+  },
+  {
+   "id": "T3",
+   "nom": "Assemblage demi-aile gauche sur bâti rotatif",
+   "hh": 70,
+   "pred": [
+    "T1"
+   ],
+   "zone": "Ailes"
+  },
+  {
+   "id": "T4",
+   "nom": "Assemblage demi-aile droite sur bâti rotatif",
+   "hh": 70,
+   "pred": [
+    "T1"
+   ],
+   "zone": "Ailes"
+  },
+  {
+   "id": "T5",
+   "nom": "Assemblage structure fuselage (cadres, cloison pare-feu, cabine)",
+   "hh": 80,
+   "pred": [
+    "T1"
+   ],
+   "zone": "Fuselage"
+  },
+  {
+   "id": "T6",
+   "nom": "Train, commandes de vol, carburant, câblage (QC2 avant fermeture)",
+   "hh": 50,
+   "pred": [
+    "T5"
+   ],
+   "zone": "Fuselage"
+  },
+  {
+   "id": "T7",
+   "nom": "Installation GMP Rotax 912, capots, hélice",
+   "hh": 40,
+   "pred": [
+    "T8"
+   ],
+   "zone": "Jonction finale"
+  },
+  {
+   "id": "T8",
+   "nom": "Préparation, apprêt et peinture des sous-ensembles",
+   "hh": 48,
+   "pred": [
+    "T2",
+    "T3",
+    "T4",
+    "T6"
+   ],
+   "zone": "Peinture"
+  },
+  {
+   "id": "T9",
+   "nom": "Pose des ailes et de l'empennage sur le fuselage, réglages, avionique, verrière",
+   "hh": 40,
+   "pred": [
+    "T7"
+   ],
+   "zone": "Jonction finale"
+  },
+  {
+   "id": "T10",
+   "nom": "Inspection finale (QC3), pesée-centrage, point fixe, vol de réception, dossier ANACIM",
+   "hh": 18,
+   "pred": [
+    "T9"
+   ],
+   "zone": "Inspection / livraison"
+  }
+ ]
+}

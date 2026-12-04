@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Visite 3D de l'unité d'assemblage d'avions ultralégers de Diass</title>
+  <meta name="description" content="Visite 3D de l'usine FAL-ZESID d'assemblage d'avions légers de catégorie ULM (Zenith STOL CH 750), projet de l'Équipe Fafalnaaw.">
+  <meta name="theme-color" content="#1F3B73">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Visite 3D de l'unité d'assemblage d'avions ultralégers de Diass">
+  <meta property="og:description" content="Visite 3D de l'usine FAL-ZESID d'assemblage d'avions légers de catégorie ULM, projet de l'Équipe Fafalnaaw.">
+  <meta property="og:url" content="https://tahiboutall.github.io/visite-3d-usine-ulm-diass/">
+  <meta property="og:image" content="https://tahiboutall.github.io/visite-3d-usine-ulm-diass/captures/01_vue_ensemble.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/three.module.min.js",
+      "three/addons/": "./vendor/three/addons/"
+    }
+  }
+  </script>
+  <!-- modules et données chargés d'emblée, en parallèle (sans attendre la lecture de chaque module pour découvrir le suivant) -->
+  <link rel="modulepreload" href="js/main.js">
+  <link rel="modulepreload" href="vendor/three/three.module.min.js">
+  <link rel="modulepreload" href="js/factory.js">
+  <link rel="modulepreload" href="js/textures.js">
+  <link rel="modulepreload" href="js/materials.js">
+  <link rel="modulepreload" href="js/optimize.js">
+  <link rel="modulepreload" href="js/workers.js">
+  <link rel="modulepreload" href="js/characters.js">
+  <link rel="modulepreload" href="js/aircraft.js">
+  <link rel="modulepreload" href="js/details.js">
+  <link rel="modulepreload" href="js/textures_details.js">
+  <link rel="modulepreload" href="js/data.js">
+  <link rel="modulepreload" href="js/util.js">
+  <link rel="modulepreload" href="js/ui.js">
+  <link rel="modulepreload" href="js/effects.js">
+  <link rel="modulepreload" href="js/hse.js">
+  <link rel="modulepreload" href="js/timeline.js">
+  <link rel="modulepreload" href="js/offline.js">
+  <link rel="modulepreload" href="vendor/three/addons/controls/OrbitControls.js">
+  <link rel="modulepreload" href="vendor/three/addons/controls/PointerLockControls.js">
+  <link rel="modulepreload" href="vendor/three/addons/environments/RoomEnvironment.js">
+  <link rel="modulepreload" href="vendor/three/addons/objects/Sky.js">
+  <link rel="modulepreload" href="vendor/three/addons/loaders/GLTFLoader.js">
+  <link rel="modulepreload" href="vendor/three/addons/utils/BufferGeometryUtils.js">
+  <link rel="modulepreload" href="vendor/three/addons/utils/SkeletonUtils.js">
+  <link rel="preload" href="assets/data/zones.json" as="fetch" crossorigin>
+  <link rel="preload" href="assets/data/balancing.json" as="fetch" crossorigin>
+  <link rel="preload" href="assets/tex/manifest.json" as="fetch" crossorigin>
+  <link rel="preload" href="assets/mesh/wing_jig.bin" as="fetch" crossorigin>
+  <link rel="preload" href="assets/mesh/wing_jig_rot90.bin" as="fetch" crossorigin>
+</head>
+<body>
+  <canvas id="scene" aria-label="Vue 3D de l'usine"></canvas>
+
+  <!-- Écran d'accueil -->
+  <section id="welcome" class="welcome">
+    <div class="welcome__inner">
+      <div class="welcome__intro">
+        <p class="overline">Équipe Fafalnaaw</p>
+        <h1>Unité d'assemblage d'avions ultralégers de&nbsp;Diass</h1>
+        <p class="lede">Visite en trois dimensions de l'usine d'assemblage d'avions légers, de la catégorie réglementaire ULM, étudiée par l'Équipe Fafalnaaw, dans la Zone économique spéciale de Diass.</p>
+        <dl class="figures" id="figures">
+          <div><dt>Cadence</dt><dd>1 <small>avion par semaine</small></dd></div>
+          <div><dt>Capacité nominale</dt><dd>40 <small>avions par an</small></dd></div>
+          <div><dt>Équipe</dt><dd>23 <small>personnes</small></dd></div>
+          <div><dt>Investissement</dt><dd>177,8 <small>millions de FCFA</small></dd></div>
+        </dl>
+      </div>
+      <aside class="brief" aria-labelledby="brief-title">
+        <h2 id="brief-title">Le projet en bref</h2>
+        <p>L'usine assemble l'avion léger Zenith STOL CH&nbsp;750, un biplace conçu pour les pistes courtes, à partir de kits importés. Elle est prévue dans la Zone économique spéciale de Diass, au Sénégal.</p>
+        <p>Chaque semaine, tous les avions avancent d'un poste de travail&nbsp;: la ligne livre ainsi un avion par semaine, avec 23&nbsp;personnes, dont 15&nbsp;opérateurs sur la ligne.</p>
+        <p>L'investissement est de 177,8&nbsp;millions de francs CFA. Deux cas de ventes sont étudiés côte à côte&nbsp;: 40&nbsp;avions par an dès la première année, ou une montée en cadence de 20, 32 puis 40.</p>
+        <p class="brief__foot">La visite montre le hall, les postes et les règles de sécurité prévus par l'étude. <a href="https://github.com/TahibouTALL/visite-3d-usine-ulm-diass" target="_blank" rel="noopener">Code source du site</a></p>
+      </aside>
+      <div class="welcome__start">
+        <div class="loading">
+          <div>
+            <div class="progress" role="progressbar" aria-label="Chargement de la visite" aria-valuemin="0" aria-valuemax="100"><span id="progress-bar"></span></div>
+            <p id="progress-text" class="progress-text" aria-live="polite"><span class="spinner" aria-hidden="true"></span>Chargement de l'usine en 3D… 0 %</p>
+          </div>
+        </div>
+        <p id="ready-hint" class="ready-hint" aria-live="polite">La visite est prête : cliquez sur « Entrer dans l’usine ».</p>
+        <div id="fallback" class="fallback" role="alert">
+          <h2>La visite 3D ne peut pas s'afficher dans ce navigateur</h2>
+          <p><span id="fallback-reason">Ce navigateur ne permet pas d'afficher la scène 3D.</span> Ouvrez cette page avec un navigateur récent&nbsp;: Chrome, Edge ou Firefox à jour (ou Safari 16.4 et plus), avec l'accélération graphique activée.</p>
+          <p>En attendant, voici l'usine en image&nbsp;:</p>
+          <a class="fallback__shot" href="captures/01_vue_ensemble.jpg" target="_blank" rel="noopener"><img id="fallback-img" data-src="captures/01_vue_ensemble.jpg" alt="Vue d'ensemble de l'usine en 3D : le hall, les postes de travail et l'aire extérieure" width="1600" height="900"></a>
+        </div>
+        <div class="actions">
+          <button id="btn-enter" class="btn btn--primary" disabled>
+            <span class="btn__label">Chargement…</span>
+          </button>
+          <button id="btn-enter-orbit" class="btn btn--ghost" disabled>Vue d'ensemble</button>
+          <button id="btn-enter-tour" class="btn btn--ghost" disabled>Visite guidée</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interface de visite -->
+  <header id="hud" class="hud hidden">
+    <div class="brand">
+      <strong>FAL-ZESID</strong>
+      <span id="zone-label">Usine</span>
+    </div>
+    <nav class="modes" aria-label="Mode de visite">
+      <button data-mode="fps" class="mode">Visite libre</button>
+      <button data-mode="orbit" class="mode">Vue d'ensemble</button>
+      <button data-mode="tour" class="mode">Visite guidée</button>
+    </nav>
+    <div class="tools">
+      <button id="btn-more" class="tool tool--more" aria-expanded="false" aria-controls="tools-more" title="Toiture et qualité graphique">Options</button>
+      <div id="tools-more" class="tools__more">
+        <button id="btn-roof" class="tool" title="Afficher / masquer la toiture">Toiture</button>
+        <button id="btn-quality" class="tool" title="Qualité graphique">Qualité : <span id="q-label">haute</span></button>
+      </div>
+      <button id="btn-help" class="tool" title="Aide">Aide</button>
+      <button id="btn-fs" class="tool" title="Plein écran">Plein écran</button>
+    </div>
+  </header>
+
+  <div id="crosshair" class="crosshair hidden"></div>
+  <div id="aim-label" class="aim-label hidden"></div>
+  <div id="tooltip" class="tooltip hidden"></div>
+  <div id="lock-hint" class="lock-hint hidden">Cliquez dans la vue pour reprendre la visite libre</div>
+
+  <aside id="minimap" class="minimap hidden" aria-label="Plan du hall">
+    <div class="minimap__head"><span>Plan masse</span><span class="muted">Nord en haut · 50 × 30 m</span></div>
+    <canvas id="minimap-canvas" width="500" height="300"></canvas>
+  </aside>
+
+  <aside id="info" class="info" aria-live="polite">
+    <button class="info__close" id="info-close" aria-label="Fermer">×</button>
+    <div id="info-body"></div>
+  </aside>
+
+  <section id="tour" class="tour hidden" aria-label="Visite guidée">
+    <div class="tour__step"><span id="tour-index">1</span><span class="muted"> / <span id="tour-count">10</span></span></div>
+    <div class="tour__text">
+      <h2 id="tour-title"></h2>
+      <p id="tour-desc"></p>
+    </div>
+    <div class="tour__ctrl">
+      <button id="tour-prev" class="tool" title="Étape précédente (flèche gauche)">Précédent</button>
+      <button id="tour-play" class="tool" aria-pressed="false" title="Pause ou lecture (barre d'espace)">Pause</button>
+      <button id="tour-next" class="tool tool--accent" title="Étape suivante (flèche droite)">Suivant</button>
+      <button id="tour-info" class="tool" title="Ouvrir la fiche détaillée de l'étape">Fiche</button>
+    </div>
+    <div class="tour__progress"><div id="tour-dots" class="tour__dots" role="group" aria-label="Étapes de la visite"></div><div class="tour__bar"><span id="tour-bar"></span></div></div>
+  </section>
+
+  <div id="help" class="help hidden" role="dialog" aria-modal="true" aria-labelledby="help-title">
+    <div class="help__inner">
+      <h2 id="help-title">Commandes</h2>
+      <table class="keys">
+        <tr class="kb"><td><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / flèches</td><td>Se déplacer (visite libre)</td></tr>
+        <tr class="kb"><td>Souris</td><td>Regarder (cliquer d'abord dans la vue)</td></tr>
+        <tr class="kb"><td><kbd>Maj</kbd></td><td>Marcher vite</td></tr>
+        <tr class="kb"><td>Clic ou <kbd>E</kbd></td><td>Ouvrir la fiche de ce qui est visé</td></tr>
+        <tr class="kb"><td>Glisser · molette</td><td>Tourner · zoomer (vue d'ensemble)</td></tr>
+        <tr class="kb"><td>Clic sur le plan</td><td>Se rendre à cet endroit</td></tr>
+        <tr class="kb"><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>Changer de mode</td></tr>
+        <tr class="kb"><td><kbd>←</kbd> <kbd>→</kbd> · <kbd>Espace</kbd></td><td>Étape précédente ou suivante · pause (visite guidée)</td></tr>
+        <tr class="kb"><td><kbd>T</kbd></td><td>Afficher / masquer la toiture</td></tr>
+        <tr class="kb"><td><kbd>H</kbd></td><td>Ouvrir ou fermer cette aide</td></tr>
+        <tr class="kb"><td><kbd>Échap</kbd></td><td>Fermer l'aide, puis la fiche</td></tr>
+        <tr class="touch"><td>Écran tactile</td><td>Joystick à gauche pour avancer, glisser à droite pour regarder, toucher un objet pour ouvrir sa fiche</td></tr>
+        <tr class="touch"><td>Visite guidée</td><td>Boutons Précédent, Pause et Suivant, ou toucher une pastille pour aller à une étape ; le bouton Fiche ouvre le détail de l'étape</td></tr>
+        <tr class="touch"><td>Options</td><td>Afficher ou masquer la toiture, choisir la qualité graphique</td></tr>
+      </table>
+      <p class="muted">Implantation, surfaces et équipements viennent du plan masse du projet. Temps, effectifs et charges viennent de l'équilibrage de la ligne. Projet de l'Équipe Fafalnaaw.</p>
+      <div id="glossary-box" class="hidden"><h3>Sigles et termes</h3><dl id="glossary" class="gloss"></dl></div>
+      <div class="help__actions">
+        <button class="btn btn--ghost" id="btn-gloss">Afficher les sigles</button>
+        <button class="btn btn--primary" id="help-close">Reprendre la visite</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="title-card" class="title-card hidden"><p class="overline">Équipe Fafalnaaw</p><h1 id="card-title">FAL-ZESID</h1><p id="card-text"></p></div>
+
+  <div id="joystick" class="joystick hidden"><div class="joystick__knob"></div></div>
+
+  <div id="offline-badge" class="offline-badge hidden" role="status">Disponible hors ligne</div>
+
+  <noscript><p class="noscript">Cette visite nécessite JavaScript et WebGL.</p></noscript>
+  <!-- Garde : si la 3D ne peut pas démarrer (WebGL absent, import maps non pris en charge, module en erreur),
+       un message lisible remplace les boutons dans la carte d'accueil, avec une capture de l'usine. -->
+  <script>
+  (function () {
+    var d = document, done = false;
+    function fail(reason) {
+      if (done || window.__fzReady) return; done = true;
+      // la carte d'accueil est déjà dans la page : le message s'affiche tout de suite
+      var w = d.getElementById('welcome'); if (!w) return;
+      w.classList.add('unsupported');
+      if (reason) d.getElementById('fallback-reason').textContent = reason;
+      var img = d.getElementById('fallback-img'); if (!img.getAttribute('src')) img.setAttribute('src', img.getAttribute('data-src'));
+    }
+    window.__fzFail = fail;
+    var gl = null;
+    try { var c = d.createElement('canvas'); gl = c.getContext('webgl2') || c.getContext('webgl'); } catch (e) {}
+    if (!gl) { fail('WebGL, qui sert à dessiner la 3D, est indisponible ou désactivé.'); return; }
+    if (!(window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('importmap'))) { fail('Ce navigateur est trop ancien pour charger la visite (modules « import maps » non pris en charge).'); return; }
+    // erreur d'un script du site avant la fin du chargement
+    window.addEventListener('error', function (e) {
+      if (window.__fzReady || !e.filename || e.filename.indexOf(location.origin) !== 0) return;
+      fail('Une erreur a interrompu le chargement de la visite.');
+    });
+    // le module principal n'a pas démarré au bout d'une minute
+    setTimeout(function () { if (!window.__fzStarted) fail("Le chargement de la visite n'a pas pu démarrer."); }, 60000);
+    // le module principal n'est chargé que si le navigateur peut l'exécuter
+    var m = d.createElement('script'); m.type = 'module'; m.src = 'js/main.js';
+    m.onerror = function () { fail("Un fichier de la visite n'a pas pu être chargé."); };
+    d.body.appendChild(m);
+  })();
+  </script>
+</body>
+</html>

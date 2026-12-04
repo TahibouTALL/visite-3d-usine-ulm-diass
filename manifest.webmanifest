@@ -1,0 +1,17 @@
+{
+  "name": "Visite 3D de l'unité d'assemblage d'avions ultralégers de Diass",
+  "short_name": "FAL-ZESID 3D",
+  "description": "Visite 3D de l'usine FAL-ZESID d'assemblage d'avions légers de catégorie ULM, Équipe Fafalnaaw.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1114",
+  "theme_color": "#1F3B73",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

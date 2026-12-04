@@ -1,0 +1,4 @@
+{
+  "modeles": [ { "fichier": "ouvrier_quaternius.glb", "genre": "h" } ],
+  "clips": { "marche": "CharacterArmature|Walk", "repos": "CharacterArmature|Idle_Neutral", "travail": "CharacterArmature|Interact" }
+}
